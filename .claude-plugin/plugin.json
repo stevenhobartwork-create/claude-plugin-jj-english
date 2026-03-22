@@ -1,0 +1,12 @@
+{
+  "name": "jj-english",
+  "description": "jj (Jujutsu VCS) support for Claude Code: blocks git misuse, provides jj guide skill and expert agent. English fork of kawaz/claude-plugin-jj.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Steven McNeil",
+    "email": "stevenGITHUBwork@proton.me"
+  },
+  "homepage": "https://github.com/stevenhobartwork-create/claude-plugin-jj-english",
+  "repository": "https://github.com/stevenhobartwork-create/claude-plugin-jj-english",
+  "license": "MIT"
+}

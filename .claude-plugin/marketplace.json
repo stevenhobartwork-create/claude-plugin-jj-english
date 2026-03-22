@@ -1,0 +1,21 @@
+{
+  "name": "claude-plugin-jj-english",
+  "owner": {
+    "name": "Steven McNeil"
+  },
+  "metadata": {
+    "description": "English fork — jj (Jujutsu VCS) support for Claude Code with git→jj command translation",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "jj-english",
+      "description": "Blocks git commands in jj repos, provides English jj guide and expert agent.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/jj-guide"],
+      "hooks": ["./hooks"],
+      "agents": ["./agents"]
+    }
+  ]
+}
